@@ -1,0 +1,27 @@
+
+### 1. GET - Menampilkan semua inventaris
+GET http://localhost:3000/api/inventaris
+
+###
+
+### 2. GET - Detail barang berdasarkan ID
+GET http://localhost:3000/api/inventaris/1
+
+###
+
+### 3. POST - Menambahkan barang baru
+POST http://localhost:3000/api/inventaris
+Content-Type: application/json
+
+{
+  "nama": "Komputer ASUS",
+  "kategori": "Komputer",
+  "jumlah": 10,
+  "kondisi": "Baik",
+  "lokasi": "Lab Komputer 2"
+}
+
+###
+
+### 4. GET - Memeriksa barang yang baru ditambahkan
+GET http://localhost:3000/api/inventaris/5
